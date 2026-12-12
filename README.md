@@ -25,5 +25,30 @@ Find out how healthy the business is, which product categories bring in the most
 - **São Paulo** has 41.9% of the 96,096 unique customers. SP, RJ and MG together have 66.5%.
 - Slower delivery means worse reviews (correlation **-0.334**): 1-star orders took 20.85 days on average, while 5-star orders took 10.22 days. Orders that took more than 20 days got a 1–2 star review 38.2% of the time, compared with 8.0% for orders delivered within 10 days.
 
+## Charts
+
+These are the charts produced by the executed notebook (exported unchanged from its outputs).
+
+**Customers by state** (São Paulo holds 41.9% of the 96,096 unique customers)
+
+![Customers by state](images/customers_by_state.png)
+
+**Monthly number of orders** (peak: November 2017, 7,544 orders)
+
+![Monthly orders](images/monthly_orders.png)
+
+**Average delivery days by review score** (1-star: 20.85 days vs. 5-star: 10.22 days; correlation -0.334)
+
+![Delivery days by review score](images/delivery_days_by_review_score.png)
+
+## How to run
+- **Google Colab (no setup):** click **Open in Colab** above, then **Runtime → Run all**. The notebook loads the 7 Olist CSVs directly from the TripleTen S3 bucket.
+- **Locally:**
+  ```bash
+  pip install pandas matplotlib jupyter nbconvert
+  jupyter nbconvert --to notebook --execute sprint4_eda_project.ipynb
+  ```
+
 ## Files
+- `images/`: the three notebook charts shown above
 - `sprint4_eda_project.ipynb`: the completed and executed notebook, with the Q9 interpretation and the Q10 executive summary
